@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class RainCatch1 {
 
-    // Calculates the estimated water collected from rainfall.
+
     public static double calculateWater(double rainfall, double roofArea,
                                         double runoffCoefficient) {
         return rainfall * roofArea * runoffCoefficient;
@@ -50,7 +50,7 @@ public class RainCatch1 {
 
         HashSet<String> recordedMonths = new HashSet<>();
 
-        // Record rainfall and calculate the estimated water for each month.
+
         for (int i = 0; i < numberOfMonths; i++) {
             System.out.println("\nRecord " + (i + 1));
 
@@ -91,7 +91,7 @@ public class RainCatch1 {
                     month, waterCollected[i]);
         }
 
-        // Display the monthly results recorded so far.
+
         System.out.println("\n========== RAINCATCH REPORT ==========");
         for (int i = 0; i < numberOfMonths; i++) {
             System.out.printf("%-12s : %.2f litres%n",
